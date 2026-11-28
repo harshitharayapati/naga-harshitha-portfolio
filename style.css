@@ -1296,3 +1296,18 @@ footer p {
     padding-top: 20px;
     margin-top: 20px;
 }
+@media (max-width: 768px) {
+    #home {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-visual {
+        min-height: 300px;
+        margin-top: 20px;
+    }
+
+    .visual-label {
+        bottom: 10px;
+    }
+}
